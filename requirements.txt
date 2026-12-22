@@ -1,0 +1,8 @@
+# Notebook dependencies (from the imports used in the notebooks)
+jupyter
+matplotlib
+numpy
+pandas
+plotly
+scikit-learn
+seaborn
